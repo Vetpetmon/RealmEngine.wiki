@@ -1,3 +1,7 @@
+Notice: This page describes features that can only be used by mod developers using the Java programming language.
+
+***
+
 Using RealmEngine as your mod's dependency allows you to hook into the `IPausableEffect` interface to determine conditions for your mob effect's duration to be put on pause.
 
 # Usage
