@@ -44,7 +44,7 @@ Example usage, where hitting an entity with a raw damage amount over 25% of the 
 
 ## Quick Direction Reference
 
-`EntityHitbox` includes an inner enum named `Direction` for quick reference.
+`EntityHitbox` includes an inner enum named `Direction` for quick reference. These are the radians for the usage in the `radius` parameter and should be used instead of hardcoded values in case if the backend of EntityHitbox updates to use a directly precise degree, for example.
 
 ```java
    public enum Direction {
