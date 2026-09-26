@@ -1,3 +1,7 @@
+Notice: This page describes features that can only be used by mod developers using the Java programming language. **Content on this page covers unreleased features that are subject to change on a future release.**
+
+***
+
 `EntityHitbox` is an up-ported and upgraded version of **Wyrms of Nyrus's** & **Scape and Run: Parasites'** MultiHitboxEntities, and all calls made are now generic calls, meaning little code needs to be adjusted to implement into the entity.
 
 This wiki page is assuming you do not know how to implement multiple hitboxes on an entity, and will include full instructions for both Minecraft and RealmEngine-specific steps in the process.
